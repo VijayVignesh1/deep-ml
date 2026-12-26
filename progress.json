@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:43:54.725Z",
+  "generated_at": "2026-12-26T15:59:14.931Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -26,6 +26,19 @@
       "last_pushed_at": "2026-12-26T15:43:53.983Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:1268": {
+      "kind": "problem",
+      "id": "1268",
+      "title": "Tensor Puzzle: Ones Vector from First Principles",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1268",
+      "path": "problems/1268-tensor-puzzle-ones-vector-from-first-principles",
+      "first_solved_at": "2026-12-26T15:59:14.372Z",
+      "last_pushed_at": "2026-12-26T15:59:14.372Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
