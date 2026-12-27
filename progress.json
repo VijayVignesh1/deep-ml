@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:42:21.122Z",
+  "generated_at": "2026-12-27T19:42:38.066Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -62,9 +62,9 @@
       "url": "https://www.deep-ml.com/problems/1270",
       "path": "problems/1270-tensor-puzzle-outer-product-via-broadcasting",
       "first_solved_at": "2026-12-27T19:42:20.505Z",
-      "last_pushed_at": "2026-12-27T19:42:20.505Z",
+      "last_pushed_at": "2026-12-27T19:42:37.445Z",
       "language": "python",
-      "lines": 15
+      "lines": 9
     }
   }
 }
